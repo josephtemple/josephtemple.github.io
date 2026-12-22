@@ -10,11 +10,9 @@ layout:
 # The tabs of sidebar
 tabs:
   # format: <filename_without_extension>: <value>
-  home: Home
-  categories: Categories
-  tags: Tags
-  archives: Archives
-  about: About
+  home: About
+  cv: CV
+  blog: Blog
 
 # the text displayed in the search bar & search results
 search:

@@ -65,10 +65,20 @@
 <script defer src="{{ script | relative_url }}"></script>
 
 {% if page.math %}
-  <!-- MathJax -->
-  <script src="{{ '/assets/js/data/mathjax.js' | relative_url }}"></script>
-  <script id="MathJax-script" async src="{{ site.data.origin[type].mathjax.js | relative_url }}"></script>
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  {% assign mj_host = "cdn." | append: "jsdelivr.net" %}
+  {% assign mj_url = "https://" | append: mj_host | append: "/npm/mathjax@3/es5/tex-mml-chtml.js" %}
+  <script id="MathJax-script" async src="{{ mj_url }}"></script>
 {% endif %}
+
+
 
 <!-- Pageviews -->
 {% if page.layout == 'post' %}

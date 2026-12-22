@@ -102,7 +102,7 @@ theme_mode: # [light | dark]
 # will be added to all media resources (site avatar, posts' images, audio and video files) paths starting with '/'
 #
 # e.g. 'https://cdn.com'
-cdn: "https://purple-img.netlify.app"
+cdn: ""
 
 # the avatar on sidebar, support local or CORS resources
 avatar: "/assets/img/avatar.png"
@@ -165,6 +165,7 @@ pwa:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 10
+paginate_path: "/blog/page:num/"
 
 # The base URL of your site
 baseurl: ""
@@ -199,6 +200,7 @@ defaults:
       # DO NOT modify the following parameter unless you are confident enough
       # to update the code of all other post links in this project.
       permalink: /posts/:title/
+      math: true
   - scope:
       path: _drafts
     values:
@@ -209,6 +211,7 @@ defaults:
     values:
       layout: page
       permalink: /:title/
+      math: true
 
 sass:
   style: compressed
