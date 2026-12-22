@@ -11,3 +11,5 @@ gem "webrick"
 group :test do
   gem "html-proofer", "~> 5.0"
 end
+
+gemspec
