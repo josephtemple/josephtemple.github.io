@@ -15,4 +15,4 @@ Outside of academia, I am a musician, a lover of turn-based strategy games (Fire
 
 * **Email:** [{{ site.social.email }}](mailto:{{ site.social.email }})
 * **GitHub:** [https://github.com/josephtemple](https://github.com/josephtemple)
-* **LinkedIn** [https://linkedin.com/joseph-temple](https://linkedin.com/joseph-temple)
+* **LinkedIn** [https://linkedin.com/in/joseph-temple](https://linkedin.com/in/joseph-temple)
